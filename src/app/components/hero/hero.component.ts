@@ -14,7 +14,7 @@ import { SmoothScrollService } from '../../services/smooth-scroll.service';
 
       <div class="container hero__layout">
         <div class="hero__copy">
-          <p class="hero__eyebrow label">{{ person.location }} · Open to 2026</p>
+          <p class="hero__eyebrow label">{{ person.location }} · Senior Software Engineer at Photon</p>
 
           <h1 class="hero__brand display">
             {{ person.firstName }}
@@ -60,7 +60,7 @@ import { SmoothScrollService } from '../../services/smooth-scroll.service';
       <div class="hero__meta container">
         <span class="label">{{ person.subtitle }}</span>
         <span class="hero__meta-line" aria-hidden="true"></span>
-        <span class="label">{{ person.experienceYears }}+ yrs · Digit Insurance</span>
+        <span class="label">{{ person.experienceYears }}+ yrs · Enterprise web apps</span>
       </div>
     </section>
   `,

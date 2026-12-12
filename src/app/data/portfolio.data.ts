@@ -17,10 +17,10 @@ export const PERSON = {
   location: 'Bengaluru, India',
   email: 'riorana95@gmail.com',
   phone: '+91 82109 71525',
-  experienceYears: 4,
+  experienceYears: 5,
   tagline: 'Interfaces with depth. Systems that hold.',
   heroParagraph:
-    'I build enterprise platforms where precise Angular UI meets resilient Java Spring Boot architecture — from Digit Insurance production systems to the Xora product suite.',
+    'I build and modernize enterprise applications with Angular and Java Spring Boot — from insurance platforms at Digit to AI-assisted legacy migration at Photon, plus the Xora product suite.',
   links: {
     linkedin: 'https://linkedin.com/in/riorana95',
     github: 'https://github.com/riorana95',
@@ -39,27 +39,42 @@ export const NAV_LINKS: NavLink[] = [
 ];
 
 export const STATS: StatItem[] = [
-  { value: 4, suffix: '+', label: 'Years building', detail: 'at Digit Insurance, end-to-end' },
-  { value: 25, suffix: '%', label: 'Load time cut', detail: 'across 500+ agent users' },
-  { value: 20, suffix: '%', label: 'API response gain', detail: 'Java 21 + virtual threads' },
-  { value: 30, suffix: '%', label: 'Defect drop', detail: 'mentored 5 engineers' },
+  { value: 4, suffix: '+', label: 'Years building', detail: 'enterprise web applications' },
+  { value: 30, suffix: '×', label: 'Faster dropdown', detail: '30s to under 1s' },
+  { value: 5, suffix: '', label: 'UI engineers led', detail: 'as Acting Tech Lead' },
+  { value: 7, suffix: '', label: 'AI agents', detail: 'for legacy migration' },
 ];
 
 export const EXPERIENCE: ExperienceItem[] = [
   {
+    company: 'Photon Interactive',
+    location: 'Bengaluru, India',
+    role: 'Senior Software Engineer I',
+    period: 'Jun 2026 — Present',
+    highlight:
+      'Migrating a legacy Java application to Angular and Spring Boot with AI agent workflows.',
+    bullets: [
+      'Modernizing a legacy Java monolith into an Angular frontend and Java Spring Boot backend.',
+      'Wrote 7 AI agent instruction sets (Discovery, Architect, Orchestrator, Backend Migration, Frontend Migration, Review & Validation, Context Optimizer) run on GitHub Copilot.',
+      'Designed the agent workflow for iterative review passes and low token usage.',
+      'Handling an SMTP migration to authenticated TLS 1.2+.',
+    ],
+    tags: ['Angular', 'Java', 'Spring Boot', 'GitHub Copilot', 'AI Agents'],
+  },
+  {
     company: 'Digit Insurance',
     location: 'Bengaluru, India',
     role: 'Senior Software Engineer — Full Stack',
-    period: 'Apr 2024 — Present',
+    period: 'Apr 2024 — May 2026',
     highlight:
-      'Leading full-stack delivery of the QC & Rule Engine Platform for Life Insurance.',
+      'Led the GMC Dynamic Configuration Platform to production as Acting Tech Lead.',
     bullets: [
-      'Architected modular Angular UI with condition-based workflows consuming Spring Boot 3 (Java 21) REST APIs secured via Spring Security (JWT + RBAC).',
-      'Acting Tech Lead since May 2024 — stepped up after TL resignation; led 5 UI engineers and coordinated a cross-functional team of ~17 across BA, QA and backend.',
-      'Upgraded backend Java 11 → Java 21 with virtual threads; built Spring Data JPA + Hibernate layers and resolved N+1 issues — improved API response time by ~20%.',
-      'Engineered 12+ Angular modules with lazy loading and OnPush change detection, cutting load time ~25% across 500+ agent users.',
+      'Stepped up as Acting Tech Lead in 2024: led 5 UI engineers and worked daily with a cross-functional team of ~17 across UI, backend, QA and BA.',
+      'Upgraded the GMC platform from Angular 14 to 21 and Java 11 to 25, delivering the end-to-end production release in 2025.',
+      'Cut a dropdown load from 30s to under 1s using Angular CDK virtual scroll, filters and pagination.',
+      'Moved to the Life Insurance QC & Rule Engine platform, using AI-assisted development with Angular 21.',
     ],
-    tags: ['Angular 21', 'Java 21', 'Spring Boot 3', 'Spring Security', 'NgRx', 'RxJS'],
+    tags: ['Angular 21', 'Java 25', 'Spring Boot', 'Angular CDK', 'RxJS'],
   },
   {
     company: 'Digit Insurance',
@@ -67,14 +82,13 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Software Engineer — Full Stack',
     period: 'Feb 2023 — Mar 2024',
     highlight:
-      'Owned the GMC Dynamic Configuration Platform — a DB-driven Angular SPA eliminating per-rule code changes.',
+      'Built the GMC Dynamic Configuration Platform from scratch — a config-driven Angular portal.',
     bullets: [
-      'Designed large-scale DB-driven Angular SPA where UI fields, tables, and validations are controlled by the database — eliminating code changes for every business rule update.',
-      'Improved performance via lazy loading, NgRx, and OnPush change detection; mentored 3 junior developers.',
-      'Collaborated on Java 11 Spring Boot API design and JPA/Hibernate query optimisation.',
-      'Built reusable Angular component libraries adopted across multiple portals, reducing team effort by ~20%.',
+      'Built a configuration-driven dynamic portal so business rule changes need less code.',
+      'Integrated Qlik Sense dashboards into the Life Insurance GTL application to show per-user work statistics.',
+      'Upgraded Angular 13 to 14 and started guiding teammates.',
     ],
-    tags: ['Angular', 'Spring Boot', 'NgRx', 'JPA/Hibernate', 'Component Library'],
+    tags: ['Angular', 'Spring Boot', 'Qlik Sense', 'REST'],
   },
   {
     company: 'Digit Insurance',
@@ -82,13 +96,13 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Graduate Trainee Engineer',
     period: 'Feb 2022 — Jan 2023',
     highlight:
-      'Delivered Angular UI for the KYC & Underwriting Portal used by agents and internal UW.',
+      'Built the KYC & Underwriting Portal used by agents across India.',
     bullets: [
-      'Built reactive forms, REST API integration, and document upload workflows for Agent-facing and internal UW portals.',
-      'Supported UAT and production releases end-to-end.',
-      'Learned the full Digit stack — Angular + Spring Boot + Java + AWS — under production pressure.',
+      'Built the KYC portal from scratch under tight deadlines.',
+      'Solo-built the Digit Care portal where users raise KYC concerns.',
+      'Moved from Angular to full-stack Angular + Java within about six months and upgraded Angular 11 to 13.',
     ],
-    tags: ['Angular', 'Spring Boot', 'Reactive Forms', 'REST'],
+    tags: ['Angular', 'Java', 'Reactive Forms', 'REST'],
   },
 ];
 
@@ -162,16 +176,15 @@ export const SKILLS: SkillGroup[] = [
     skills: [
       { name: 'Angular (v11–21)', level: 96 },
       { name: 'TypeScript', level: 92 },
-      { name: 'RxJS / NgRx', level: 90 },
+      { name: 'RxJS', level: 90 },
       { name: 'Signals & Standalone', level: 94 },
-      { name: 'React (Hooks/Redux)', level: 78 },
     ],
   },
   {
     category: 'Backend',
     icon: '◈',
     skills: [
-      { name: 'Java 21 / Spring Boot 3', level: 93 },
+      { name: 'Java (11–25) / Spring Boot', level: 93 },
       { name: 'Spring Security / JWT', level: 90 },
       { name: 'JPA / Hibernate', level: 90 },
       { name: 'Apache Kafka', level: 80 },

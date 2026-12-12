@@ -21,8 +21,8 @@ import { RevealDirective } from '../../directives/reveal.directive';
           </h2>
 
           <p class="contact__sub">
-            Available for Full Stack or Angular-focused roles, freelance consulting, and
-            ambitious side projects. Remote or Bengaluru on-site.
+            Happy to talk about Angular, Java Spring Boot, legacy modernization, and
+            ambitious side projects.
           </p>
 
           <a class="contact__primary" [href]="person.links.email">

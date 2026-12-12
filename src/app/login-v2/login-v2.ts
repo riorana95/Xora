@@ -24,25 +24,25 @@ import { environment } from '../environments/environment';
 
 declare const google:
   | {
-      accounts: {
-        id: {
-          initialize: (config: {
-            client_id: string;
-            callback: (response: { credential?: string }) => void;
-          }) => void;
-          renderButton: (
-            parent: HTMLElement,
-            options: {
-              theme: string;
-              size: string;
-              width: number;
-              text?: string;
-              shape?: string;
-            },
-          ) => void;
-        };
+    accounts: {
+      id: {
+        initialize: (config: {
+          client_id: string;
+          callback: (response: { credential?: string }) => void;
+        }) => void;
+        renderButton: (
+          parent: HTMLElement,
+          options: {
+            theme: string;
+            size: string;
+            width: number;
+            text?: string;
+            shape?: string;
+          },
+        ) => void;
       };
-    }
+    };
+  }
   | undefined;
 
 type Particle = {
@@ -81,6 +81,7 @@ export class LoginV2 implements OnInit, AfterViewInit, OnDestroy {
   loaded = false;
   showPassword = false;
   activeField = '';
+  isUnderMaintance = true;
 
   /* =========================================================
      PARALLAX
@@ -445,9 +446,8 @@ export class LoginV2 implements OnInit, AfterViewInit, OnDestroy {
           Math.PI * 2,
         );
 
-        ctx.fillStyle = `rgba(37, 211, 225, ${
-          alpha * 0.08
-        })`;
+        ctx.fillStyle = `rgba(37, 211, 225, ${alpha * 0.08
+          })`;
 
         ctx.fill();
       }
@@ -641,8 +641,8 @@ export class LoginV2 implements OnInit, AfterViewInit, OnDestroy {
 
     const api =
       error.error as
-        | ApiErrorResponse
-        | undefined;
+      | ApiErrorResponse
+      | undefined;
 
     this.errorMsg =
       api?.message ??
