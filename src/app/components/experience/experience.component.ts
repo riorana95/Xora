@@ -13,7 +13,7 @@ import { RevealDirective } from '../../directives/reveal.directive';
         <header class="section-head" appReveal="rise">
           <span class="label">03 — Trajectory</span>
           <h2 class="section-head__title display">
-            Four years, <em>one company</em>, three promotions.
+            From trainee to <em>tech lead</em>, now modernizing with AI.
           </h2>
         </header>
 

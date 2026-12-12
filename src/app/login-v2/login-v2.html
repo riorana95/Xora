@@ -243,10 +243,85 @@
 
   </section>
 
+
+  @if(isUnderMaintance){
+  <!-- =====================================================
+     MAINTENANCE SECTION
+====================================================== -->
+
+  <section class="login-section">
+    <div class="login-panel maintenance-panel">
+
+      <div class="panel-glow"></div>
+
+      <div class="maintenance-content">
+
+        <!-- STATUS ICON -->
+        <div class="maintenance-icon">
+          <div class="maintenance-icon-ring"></div>
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18l3 3 5.3-5.3a5 5 0 0 0 6.4-6.4L14 13l-3-3 3.7-3.7Z"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+
+        <!-- STATUS -->
+        <div class="maintenance-status">
+          <span class="status-dot"></span>
+          SYSTEM MAINTENANCE
+        </div>
+
+        <!-- HEADING -->
+        <h1>
+          Something<br>
+          <span>better is coming.</span>
+        </h1>
+
+        <!-- DESCRIPTION -->
+        <p class="maintenance-description">
+          The XORA Portal is currently undergoing maintenance
+          as we work behind the scenes to bring you a better,
+          faster and more seamless experience.
+        </p>
+
+        <!-- PROGRESS INDICATOR -->
+        <div class="maintenance-progress">
+          <div class="progress-info">
+            <span>UPGRADING THE ECOSYSTEM</span>
+            <span class="progress-pulse">IN PROGRESS</span>
+          </div>
+
+          <div class="progress-track">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+
+        <!-- FOOTER MESSAGE -->
+        <div class="maintenance-footer">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path
+              d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42m0-12.72-1.42 1.42m-9.88 9.88-1.42 1.42"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+
+          Thank you for your patience. We'll be back soon.
+        </div>
+
+        <!-- BRAND -->
+        <div class="maintenance-brand">
+          <span>XORA</span>
+          <small>BUILDING WHAT'S NEXT.</small>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  }
+  @else{
   <!-- =====================================================
        LOGIN SECTION
   ====================================================== -->
-
   <section class="login-section">
 
     <div class="login-panel">
@@ -445,5 +520,5 @@
     </div>
 
   </section>
-
+  }
 </div>

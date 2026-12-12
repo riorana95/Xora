@@ -29,15 +29,21 @@ import { RevealDirective } from '../../directives/reveal.directive';
           <div class="about__copy">
             <p class="about__lead" appReveal="rise">
               I'm {{ person.name }} — a {{ person.title | lowercase }} based in
-              {{ person.location }}. For 4+ years I've been shipping enterprise insurance
-              platforms at Digit Insurance, owning the stack from Angular standalone
-              components down to Spring Boot services and PostgreSQL schemas.
+              {{ person.location }}, with {{ person.experienceYears }}+ years of building enterprise
+              applications. I'm currently a Senior Software Engineer at Photon, after growing from
+              Graduate Trainee to Acting Tech Lead on insurance platforms at Digit Insurance.
             </p>
 
             <p class="about__body" appReveal="rise" [delay]="0.08">
-              My favourite work sits where motion design meets system design: kinetic Angular
-              UIs driven by Signals and OnPush, talking to Java 21 services with virtual
-              threads, secured through Spring Security, and shipped through Kafka and AWS.
+              I work across Angular and Java Spring Boot, from config-driven portals and faster,
+              smoother UIs to the services behind them. My current focus is migrating a legacy Java
+              application to a modern stack using AI agent workflows.
+            </p>
+
+            <p class="about__body" appReveal="rise" [delay]="0.1">
+              At Digit, I built the KYC portal used by agents across India, then built the
+              config-driven GMC platform from scratch and later led it to production on Angular 21
+              and Java 25. In 2025 I received the Top Gun Award, Digit's highest individual honour.
             </p>
 
             <p class="about__body" appReveal="rise" [delay]="0.12">
@@ -64,7 +70,7 @@ import { RevealDirective } from '../../directives/reveal.directive';
               </div>
               <div class="about__portrait-meta">
                 <span class="label">Stack focus</span>
-                <p>Angular 21 · Spring Boot 3 · Java 21</p>
+                <p>Angular · Java · Spring Boot</p>
               </div>
               <div class="about__portrait-tags">
                 @for (tag of focusTags; track tag) {
@@ -99,7 +105,18 @@ export class AboutComponent {
   readonly person = PERSON;
   readonly stats = STATS;
   readonly education = EDUCATION;
-  readonly focusTags = ['Signals', 'Standalone', 'NgRx', 'RxJS', 'Spring Security', 'Kafka', 'AWS'];
+  readonly focusTags = [
+    'Signals',
+    'Standalone',
+    'RxJS',
+    'Spring Security',
+    'Kafka',
+    'AWS',
+    'AI Agents',
+    'GitHub Copilot',
+    'SonarQube',
+    'Swagger',
+  ];
 
   private readonly destroyRef = inject(DestroyRef);
   private readonly statsRef = viewChild<ElementRef<HTMLElement>>('statsRow');
